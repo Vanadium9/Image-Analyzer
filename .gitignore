@@ -1,0 +1,42 @@
+# C++ Build Artifacts
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.dll
+*.so
+*.dylib
+*.a
+
+# CMake Artifacts
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+CTestTestfile.cmake
+/build/
+
+# Qt Creator specific
+*.user
+*.pro.user
+*.autosave
+
+# Microsoft Visual Studio
+.vs/
+*.suo
+*.user
+*.sln
+*.vcxproj
+*.filters
+
+# IDE specific
+.vscode/
+.idea/
+*.swp
+*~
+
+# Temporary and Log files
+*.log
+*.tmp
